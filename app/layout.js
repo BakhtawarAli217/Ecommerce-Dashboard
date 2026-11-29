@@ -24,9 +24,9 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${InterFont.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#F8F9FF]">
+      <body className="min-h-full flex bg-[#F8F9FF]">
         <SideBar/>
-        <main>{children}</main>
+        <main className="flex-1 p-4">{children}</main>
         </body>
     </html>
   );
